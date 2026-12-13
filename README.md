@@ -5,7 +5,7 @@ A 15-day preparation challenge focused on Python programming, problem-solving, d
 
 ## Daily Progress
 
-### Day 1 – Python Fundamentals
+### Day 1 - Python Fundamentals
 - Python variables and data types
 - Conditional statements
 - Loops
@@ -17,7 +17,7 @@ A 15-day preparation challenge focused on Python programming, problem-solving, d
 - Python
 - Git
 - GitHub
-- Odoo (upcoming preparation topics)
+- Odoo
 
 ## Goal
 Improve programming logic, debugging skills, practical development knowledge, and technical interview confidence.
